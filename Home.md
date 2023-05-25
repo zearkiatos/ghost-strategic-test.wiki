@@ -16,7 +16,7 @@ En el siguiente enlace podrá encontrar el documento en el que se explica la est
 
 ## Inventario de pruebas manuales
 
-En el siguiente enlace podrá encontrar el inventario de pruebas manuales, **ver aquí**
+En el siguiente enlace podrá encontrar el inventario de pruebas manuales, [ver aquí](https://uniandes-my.sharepoint.com/:x:/r/personal/ma_tovarb12_uniandes_edu_co/Documents/Pruebas%20automatizadas/Semana%208/inventario-pruebas-exploratorias.xlsx?d=w170476723ae7439490b4037328351773&csf=1&web=1&e=CLwRgM)
 
 ## Resultados de la estrategia de la primera semana.
 A continuación se relaciona el avance de la estrategia de la primera semana:
