@@ -21,6 +21,9 @@ En el siguiente enlace podrá encontrar el inventario de pruebas manuales, [ver 
 ## Resultados de la estrategia de la primera semana.
 A continuación se relaciona el avance de la estrategia de la primera semana:
 
+### Instrucciones para ejecutar los resultados de la estrategia primera semana
+aquí van las instrucciones
+
 
 ## Incidencias encontradas
 
