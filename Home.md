@@ -38,3 +38,6 @@ A continuación encontrará el listado de incidencias encontradas en Ghost tras 
 8|[105](https://github.com/zearkiatos/tests-e2e-poc/issues/105)|Ghost permite agregar cualquier texto al modificar idioma de publicación|
 9|[108](https://github.com/zearkiatos/tests-e2e-poc/issues/108)|Ghost - Error en la creación de Tags sin nombre|
 10|[109](https://github.com/zearkiatos/tests-e2e-poc/issues/109)|Ghost - Error en la actualización de una página existente|
+
+
+[Ver carpeta de la estrategia](https://uniandes-my.sharepoint.com/:f:/g/personal/ma_tovarb12_uniandes_edu_co/EvhDZJAmVyxEmxa9coKhLqUBWdvXwRmcXQXhREdvG49Sow?e=dNairW)
