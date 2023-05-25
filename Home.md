@@ -44,6 +44,14 @@ En el siguiente enlace podrá encontrar el inventario de pruebas manuales, [ver 
 ## Resultados de la estrategia de la primera semana.
 A continuación se relaciona el avance de la estrategia de la primera semana:
 
+En la semana 1 se ejecutan pruebas sobre las siguientes funcionalidades:
+Id | Funcionalidad | Descripción
+-- | -- | --
+FN001 | Inicio de sesión | Permite el acceso a ghost
+FN002 | Páginas | Permite ver las páginas creadas agregar o editarlas
+FN003 | Posts | Muestra los posts creados en el cms y permite crear nuevos post o editarlos.
+FN004 | Tags | Permite ver los tags previamente creados y adicionalmente es posible crearlos o editarlos.
+
 * Pruebas Manuales. [ver aquí](https://uniandes-my.sharepoint.com/:x:/r/personal/ma_tovarb12_uniandes_edu_co/Documents/Pruebas%20automatizadas/Semana%208/inventario-pruebas-exploratorias.xlsx?d=w170476723ae7439490b4037328351773&csf=1&web=1&e=CLwRgM)
 * Pruebas de reconocimiento
 * Pruebas e2e
