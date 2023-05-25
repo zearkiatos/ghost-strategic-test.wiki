@@ -26,7 +26,15 @@ A continuación se relaciona el avance de la estrategia de la primera semana:
 
 A continuación encontrará el listado de incidencias encontradas en Ghost tras la ejecución de la primera semana de pruebas:
 
-|id|Descripción|
-|__|___________|
-|  |           |
-
+#|Id | Defecto | 
+--|-- | -- | 
+1|[97](https://github.com/zearkiatos/tests-e2e-poc/issues/97)|Ghost revela información que vulnera las cuentas de usuario al iniciar sesión|
+2|[98](https://github.com/zearkiatos/tests-e2e-poc/issues/98)|Ghost revela información que vulnera las contraseñas de los usuarios al iniciar sesión|
+3|[99](https://github.com/zearkiatos/tests-e2e-poc/issues/99)|Ghost permite crear una página sin título|
+4|[100](https://github.com/zearkiatos/tests-e2e-poc/issues/100)|Ghost permite crear páginas con títulos que tienen caracteres especiales|
+5|[101](https://github.com/zearkiatos/tests-e2e-poc/issues/101)|Ghost no debería permitir crear un post con un titulo con caracteres especiales un post debería tener un título legible|
+6|[102](https://github.com/zearkiatos/tests-e2e-poc/issues/102)|Mensaje incorrecto al invitar un miembro con una dirección de correo extensa|
+7|[104](https://github.com/zearkiatos/tests-e2e-poc/issues/104)|Ghost permite crear un post sin título|
+8|[105](https://github.com/zearkiatos/tests-e2e-poc/issues/105)|Ghost permite agregar cualquier texto al modificar idioma de publicación|
+9|[108](https://github.com/zearkiatos/tests-e2e-poc/issues/108)|Ghost - Error en la creación de Tags sin nombre|
+10|[109](https://github.com/zearkiatos/tests-e2e-poc/issues/109)|Ghost - Error en la actualización de una página existente|
