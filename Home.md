@@ -12,7 +12,7 @@ En el siguiente enlace podrá encontrar video de presentación de la estrategia 
 
 ## Documento estrategia.
 
-En el siguiente enlace podrá encontrar el documento en el que se explica la estrategia de pruebas, https://uniandes-my.sharepoint.com/:w:/r/personal/ma_tovarb12_uniandes_edu_co/Documents/Pruebas%20automatizadas/Semana%208/[Estrategia-pruebas-semana-8.docx](https://uniandes-my.sharepoint.com/:w:/r/personal/ma_tovarb12_uniandes_edu_co/Documents/Pruebas%20automatizadas/Semana%208/Estrategia-pruebas-semana-8.docx?d=w6c7583bf7e864e2680ec840a8459e85f&csf=1&web=1&e=owkqKL)?d=w6c7583bf7e864e2680ec840a8459e85f&csf=1&web=1&e=owkqKL
+En el siguiente enlace podrá encontrar el documento en el que se explica la estrategia de pruebas, [ver aquí](https://uniandes-my.sharepoint.com/:w:/r/personal/ma_tovarb12_uniandes_edu_co/Documents/Pruebas%20automatizadas/Semana%208/Estrategia-pruebas-semana-8.docx?d=w6c7583bf7e864e2680ec840a8459e85f&csf=1&web=1&e=owkqKL)
 
 ## Inventario de pruebas manuales
 
