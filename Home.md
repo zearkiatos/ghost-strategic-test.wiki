@@ -14,12 +14,41 @@ En el siguiente enlace podrá encontrar video de presentación de la estrategia 
 
 En el siguiente enlace podrá encontrar el documento en el que se explica la estrategia de pruebas, [ver aquí](https://uniandes-my.sharepoint.com/:w:/r/personal/ma_tovarb12_uniandes_edu_co/Documents/Pruebas%20automatizadas/Semana%208/Estrategia-pruebas-semana-8.docx?d=w6c7583bf7e864e2680ec840a8459e85f&csf=1&web=1&e=owkqKL)
 
+## Funcionalidades que se probarán en la estrategia
+
+
+
+Id | Funcionalidad | Descripción
+-- | -- | --
+FN001 | Inicio de sesión | Permite el acceso a ghost
+FN002 | Páginas | Permite ver las páginas creadas agregar o editarlas
+FN003 | Posts | Muestra los posts creados en el cms y permite crear nuevos post o editarlos.
+FN004 | Tags | Permite ver los tags previamente creados y adicionalmente es posible crearlos o editarlos.
+FN005 | Staff | Permite visualizar usuarios creados en el entorno con diferentes roles.
+FN006 | Labs | Permite habilitar la opción de Miembros, entre otras funcionalidades.
+FN007 | Posts agendados | Permite crear post y agregarle y programar su publicación.
+FN008 | Posts publicados | Es el listado de post que se han publicado.
+FN009 | Configuración general - navegación | Permite agregar opciones en el menú principal
+FN010 | Configuración general - nombre del sitio | Permite modificar el nombre del sitio
+FN011 | Diseño navegación - menú principal | Permite agregar o eliminar opciones al menú principal del sitio
+FN012 | Inyección de código | Permite inyectar código HTML o scripts dentro del encabezado de la página y/o en el pie de la página
+FN013 | Integraciones | Permite visualizar las integraciones de la aplicación
+FN014 | Labs | Permite ver nuevas funcionalidades de la aplicación​ que están en evaluación.
+
+
+
 ## Inventario de pruebas manuales
 
 En el siguiente enlace podrá encontrar el inventario de pruebas manuales, [ver aquí](https://uniandes-my.sharepoint.com/:x:/r/personal/ma_tovarb12_uniandes_edu_co/Documents/Pruebas%20automatizadas/Semana%208/inventario-pruebas-exploratorias.xlsx?d=w170476723ae7439490b4037328351773&csf=1&web=1&e=CLwRgM)
 
 ## Resultados de la estrategia de la primera semana.
 A continuación se relaciona el avance de la estrategia de la primera semana:
+
+* Pruebas Manuales. [ver aquí](https://uniandes-my.sharepoint.com/:x:/r/personal/ma_tovarb12_uniandes_edu_co/Documents/Pruebas%20automatizadas/Semana%208/inventario-pruebas-exploratorias.xlsx?d=w170476723ae7439490b4037328351773&csf=1&web=1&e=CLwRgM)
+* Pruebas de reconocimiento
+* Pruebas e2e
+* Pruebas VRT
+
 
 ### Instrucciones para ejecutar los resultados de la estrategia primera semana
 aquí van las instrucciones
