@@ -1,0 +1,1 @@
+# Estrategia de pruebas Ghost CMS v3.41.1
