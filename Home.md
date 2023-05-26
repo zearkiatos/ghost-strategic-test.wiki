@@ -119,7 +119,7 @@ A continuación encontrará el listado de incidencias encontradas en Ghost tras 
 10|[109](https://github.com/zearkiatos/tests-e2e-poc/issues/109)|Ghost - Error en la actualización de una página existente|
 11|[4](https://github.com/zearkiatos/ghost-strategic-test/issues/4)|En la opción editar o crear post en post settings metadata permite ingresar más caracteres de los recomendados en cada campo y los valores se almacenan|
 12|[5](https://github.com/zearkiatos/ghost-strategic-test/issues/5)|En editar post en la opción Post Settings meta data no tiene un botón para guardar cambios|
-13|[5](https://github.com/zearkiatos/ghost-strategic-test/issues/6)|Crear post no permite definir la forma o distribución en que se mostrará el post publicado|
+13|[6](https://github.com/zearkiatos/ghost-strategic-test/issues/6)|Crear post no permite definir la forma o distribución en que se mostrará el post publicado|
 
 
 [Ver carpeta de la estrategia](https://uniandes-my.sharepoint.com/:f:/g/personal/ma_tovarb12_uniandes_edu_co/EvhDZJAmVyxEmxa9coKhLqUBWdvXwRmcXQXhREdvG49Sow?e=dNairW)
