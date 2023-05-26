@@ -70,14 +70,14 @@ Resultado de ejecución de monkeys [ver aquí](https://github.com/zearkiatos/gho
 
 A continuación la relación de escenarios de prueba e2e con generación de datos creados para la semana 1
 
-Escenario | Descripción de escenario | Herramienta | Estrategía | Generación de datos
+Escenario | Descripción de escenario  | Estrategía | Generación de datos
 -- | -- | -- | -- | --
-4 | [Crear una nueva página](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-create-page-random.cy.js) | cypress | Escenario aleatorio | Faker
-5 | [Crear una nueva página con campos opcionales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-create-page-optional-fields-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
-6 | [Crear una página con título con caracteres especiales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/pseudo-random-tests/test-create-page-title-with-special-characters-pseudorandom.cy.js) | cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
-7 | [Crear una página con una división o divider en el body](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-create-page-with-divider-random.cy.js) | cypress | Escenario aleatorio | Faker
-8 | [Crear una página con título con longitud superior al limite (255)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-create-post-longer-title-apriori.cy.js) | cypress | Pool de datos a priori | admin
-9 | [Crear una página con título con longitud inferior al limite (255)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-create-page-maximum-length-minus-one-title-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+4 | [Crear una nueva página](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-page-random.cy.js) | Escenario aleatorio | Faker
+5 | [Crear una nueva página con campos opcionales](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-page-optional-fields-apriori.cy.js)  | Pool de datos a priori | Mockaroo
+6 | [Crear una página con título con caracteres especiales](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-page-title-with-special-characters-pseudorandom.cy.js)  | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+7 | [Crear una página con una división o divider en el body](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-page-with-divider-random.cy.js)  | Escenario aleatorio | Faker
+8 | [Crear una página con título con longitud superior al limite (255)](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-page-longer-title-apriori.cy.js)  | Pool de datos a priori | admin
+9 | [Crear una página con título con longitud inferior al limite (255)](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-page-maximum-length-minus-one-title-apriori.cy.js)  | Pool de datos a priori | Mockaroo
 
 
 
