@@ -53,8 +53,32 @@ FN003 | Posts | Muestra los posts creados en el cms y permite crear nuevos post 
 FN004 | Tags | Permite ver los tags previamente creados y adicionalmente es posible crearlos o editarlos.
 
 * Pruebas Manuales. [ver aquí](https://uniandes-my.sharepoint.com/:x:/r/personal/ma_tovarb12_uniandes_edu_co/Documents/Pruebas%20automatizadas/Semana%208/inventario-pruebas-exploratorias.xlsx?d=w170476723ae7439490b4037328351773&csf=1&web=1&e=CLwRgM)
+
+
 * Pruebas de reconocimiento
+
+A continuación la relación de monkeys creados para la semana 1
+
+Id | Funcionalidad | Descripción
+-- | -- | --
+1|Páginas|Monkey para pruebas de reconocimiento en la funcionalidad de páginas [ver monkey](https://github.com/zearkiatos/ghost-strategic-test/blob/864224410214c506bd160acd9d54fad799cf17bc/cypress/e2e/monkey/smart-monkey.cy.js#L659)
+
+
+Resultado de ejecución de monkeys [ver aquí](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/results/monkey-execution.html)
+
 * Pruebas e2e
+
+A continuación la relación de escenarios de prueba e2e con generación de datos creados para la semana 1
+
+Escenario | Descripción de escenario | Herramienta | Estrategía | Generación de datos
+-- | -- | -- | -- | --
+4 | [Crear una nueva página](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-create-page-random.cy.js) | cypress | Escenario aleatorio | Faker
+5 | [Crear una nueva página con campos opcionales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-create-page-optional-fields-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+6 | [Crear una página con título con caracteres especiales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/pseudo-random-tests/test-create-page-title-with-special-characters-pseudorandom.cy.js) | cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+7 | [Crear una página con una división o divider en el body](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-create-page-with-divider-random.cy.js) | cypress | Escenario aleatorio | Faker
+8 | [Crear una página con título con longitud superior al limite (255)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-create-post-longer-title-apriori.cy.js) | cypress | Pool de datos a priori | admin
+9 | [Crear una página con título con longitud inferior al limite (255)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-create-page-maximum-length-minus-one-title-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+
 
 
 ### Instrucciones para ejecutar los resultados de la estrategia primera semana
