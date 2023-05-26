@@ -52,7 +52,8 @@ FN002 | Páginas | Permite ver las páginas creadas agregar o editarlas
 FN003 | Posts | Muestra los posts creados en el cms y permite crear nuevos post o editarlos.
 FN004 | Tags | Permite ver los tags previamente creados y adicionalmente es posible crearlos o editarlos.
 
-* Pruebas Manuales. [ver aquí](https://uniandes-my.sharepoint.com/:x:/r/personal/ma_tovarb12_uniandes_edu_co/Documents/Pruebas%20automatizadas/Semana%208/inventario-pruebas-exploratorias.xlsx?d=w170476723ae7439490b4037328351773&csf=1&web=1&e=CLwRgM)
+* Pruebas Manuales. 
+En el siguiente enlace podrá encontrar la relación de pruebas manuales ejecutadas para la semana 1. [ver aquí](https://uniandes-my.sharepoint.com/:x:/r/personal/ma_tovarb12_uniandes_edu_co/Documents/Pruebas%20automatizadas/Semana%208/inventario-pruebas-exploratorias.xlsx?d=w170476723ae7439490b4037328351773&csf=1&web=1&e=CLwRgM)
 
 
 * Pruebas de reconocimiento
@@ -82,7 +83,22 @@ Escenario | Descripción de escenario  | Estrategia | Generación de datos
 
 
 ### Instrucciones para ejecutar los resultados de la estrategia primera semana
-aquí van las instrucciones
+
+A continuación se puede encontrar las instrucciones para la ejecución de los escenarios de prueba con generación de datos.
+
+1. Clonar el repositorio con el comando: `git clone https://github.com/zearkiatos/ghost-strategic-test.git` y ubicarse en la rama develop
+2. Abrir el proyecto de pruebas clonado en su editor de preferencia, sugerimos Visual Studio Code
+3. Ejecución del proyecto de pruebas de cypress 
+3.1. Ingresar a la carpeta ghost-strategic-test/cypress con el comando cd 
+3.2. Ejecutar el comando `npm install` para que las dependencias del proyecto se instalen
+3.3. Ejecutar las pruebas con el comando `cypress open` o si se desea en modo headless con el comando `cypress aun headless`. 
+4. Los monkeys creados en el proyecto están ubicados en la carpeta:
+![image](https://github.com/zearkiatos/ghost-strategic-test/assets/48004607/319414cf-2968-4d5c-9c02-e6c712cb1877)
+5. Los escenarios de pruebas e2e con generación de datos están ubicados en la carpeta:
+![image](https://github.com/zearkiatos/ghost-strategic-test/assets/48004607/d21556f1-5dd4-45c0-b1e5-e6018cb82ec8)
+
+
+Nota: Si se desea ejecutar en un sistema Mac o Linux utilizar el comando sudo. 
 
 
 ## Incidencias encontradas
