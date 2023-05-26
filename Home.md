@@ -55,7 +55,6 @@ FN004 | Tags | Permite ver los tags previamente creados y adicionalmente es posi
 * Pruebas Manuales. [ver aquí](https://uniandes-my.sharepoint.com/:x:/r/personal/ma_tovarb12_uniandes_edu_co/Documents/Pruebas%20automatizadas/Semana%208/inventario-pruebas-exploratorias.xlsx?d=w170476723ae7439490b4037328351773&csf=1&web=1&e=CLwRgM)
 * Pruebas de reconocimiento
 * Pruebas e2e
-* Pruebas VRT
 
 
 ### Instrucciones para ejecutar los resultados de la estrategia primera semana
