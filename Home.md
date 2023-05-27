@@ -83,6 +83,16 @@ Escenario | Descripción de escenario  | Estrategia | Generación de datos
 
 
 
+
+## Precondiciones
+1. Ghost previamente instalado
+2. La configuración inicial (Creación del sitio) en ghost ha sido completada
+3. Para la configuración inicial se sugiere que el usuario administrador tenga las siguientes credenciales de acceso: 
+Usuario: teste2e@test.com 
+Contraseña: Teste2e12345*
+Sin embargo, es posible cambiar los datos de acceso de los test tanto para los casos en cypress en el siguiente archivo:
+[cypress archivo login-data.json](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/fixtures/login-data.json)
+
 ### Instrucciones para ejecutar los resultados de la estrategia primera semana
 
 A continuación se puede encontrar las instrucciones para la ejecución de los escenarios de prueba con generación de datos.
@@ -99,7 +109,18 @@ A continuación se puede encontrar las instrucciones para la ejecución de los e
 ![image](https://github.com/zearkiatos/ghost-strategic-test/assets/48004607/d21556f1-5dd4-45c0-b1e5-e6018cb82ec8)
 
 
-Nota: Si se desea ejecutar en un sistema Mac o Linux utilizar el comando sudo. 
+Nota: Si se desea ejecutar en un sistema Mac o Linux utilizar el comando sudo.
+
+### Instrucciones extra (opcional)
+
+* Si desea puede usar docker 🐳 y script de javascript para ejecutar las pruebas
+1. Debe tener instalado docker y docker compose en su equipo
+2. Una vez tenga ambos recursos.
+3. Podrá ejecutar con el siguiente comando
+
+`npm run cypress:open`
+
+Nota: Este comando ejecutara docker compose con una instancia de ghost y la UI de cypress
 
 
 ## Incidencias encontradas
