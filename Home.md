@@ -60,9 +60,10 @@ En el siguiente enlace podrá encontrar la relación de pruebas manuales ejecuta
 
 A continuación la relación de monkeys creados para la semana 1
 
-Id | Funcionalidad | Descripción
--- | -- | --
-1|Páginas|Monkey para pruebas de reconocimiento en la funcionalidad de páginas [ver monkey](https://github.com/zearkiatos/ghost-strategic-test/blob/864224410214c506bd160acd9d54fad799cf17bc/cypress/e2e/monkey/smart-monkey.cy.js#L659)
+|Id  | Funcionalidad | Descripción|
+-----|-------------- |------------|
+|1|Páginas|Monkey para pruebas de reconocimiento en la funcionalidad de páginas [ver monkey](https://github.com/zearkiatos/ghost-strategic-test/blob/864224410214c506bd160acd9d54fad799cf17bc/cypress/e2e/monkey/smart-monkey.cy.js#L659)|
+|2|Post | Monkeys para creación de post [Ver monkey](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/monkey/monkey-test-for-post.cy.js)|
 
 
 Resultado de ejecución de monkeys [ver aquí](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/results/monkey-execution.html)
