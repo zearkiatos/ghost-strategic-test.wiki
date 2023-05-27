@@ -148,5 +148,6 @@ A continuación encontrará el listado de incidencias encontradas en Ghost tras 
 13|[6](https://github.com/zearkiatos/ghost-strategic-test/issues/6)|Crear post no permite definir la forma o distribución en que se mostrará el post publicado|
 14|[8](https://github.com/zearkiatos/ghost-strategic-test/issues/8)|Ghost - Error en actualización de un Tag Existente|
 15|[9](https://github.com/zearkiatos/ghost-strategic-test/issues/9)|Ghost - Error en creación de un Tag - Límite máximo de caracteres en descripción|
+16|[10](https://github.com/zearkiatos/ghost-strategic-test/issues/10)|Ghost - Alerta de error obstructiva en actualización de Tag|
 
 [Ver carpeta de la estrategia](https://uniandes-my.sharepoint.com/:f:/g/personal/ma_tovarb12_uniandes_edu_co/EvhDZJAmVyxEmxa9coKhLqUBWdvXwRmcXQXhREdvG49Sow?e=dNairW)
