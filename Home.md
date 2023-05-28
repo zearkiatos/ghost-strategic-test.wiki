@@ -152,5 +152,6 @@ A continuación encontrará el listado de incidencias encontradas en Ghost tras 
 17|[11](https://github.com/zearkiatos/ghost-strategic-test/issues/11)|Ghost - En el formulario de creación de post el botón de agregar imagenes, html o markdown desaparece al ubicar foco en el titulo|
 18|[12](https://github.com/zearkiatos/ghost-strategic-test/issues/12)|Ghost - Error creación de Tag en Descripción de la sección Meta|
 19|[13](https://github.com/zearkiatos/ghost-strategic-test/issues/13)|Ghost - Error actualización de Tag en Descripción de la sección Meta|
+20|[14](https://github.com/zearkiatos/ghost-strategic-test/issues/14)|Ghost - Error actualización de Tag en Descripción de la sección Facebook|
 
 [Ver carpeta de la estrategia](https://uniandes-my.sharepoint.com/:f:/g/personal/ma_tovarb12_uniandes_edu_co/EvhDZJAmVyxEmxa9coKhLqUBWdvXwRmcXQXhREdvG49Sow?e=dNairW)
