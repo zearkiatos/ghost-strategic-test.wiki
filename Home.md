@@ -7,7 +7,6 @@
 
 En el siguiente enlace podrá encontrar video de presentación de la estrategia de pruebas, **ver aquí**
 
-![image](https://github.com/zearkiatos/ghost-strategic-test/assets/48004607/a443e2ee-a160-487a-9961-e3391f8edee1)
 
 
 ## Documento estrategia.
