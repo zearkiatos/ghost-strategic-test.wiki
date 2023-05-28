@@ -88,7 +88,7 @@ Escenario | Descripción de escenario  | Estrategia | Generación de datos
 10 | [Crear un nuevo post con markdown con data aleatoria](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-post.cy.js#L112)  | Escenario aleatorio | Faker
 11 | [Crear un nuevo Tag](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-post.cy.js#L112)  | Escenario aleatorio | Faker
 12 | [Actualizar un Tag con todos los campos opcionales](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-post.cy.js#L112)  | Escenario aleatorio | Mockaroo
-13 | [Actualizar un Tag sección Facebook](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-post.cy.js#L112)  | Escenario aleatorio | Mockaroo
+13 | [Actualizar un tag habilitar opción Facebook Titulo - Unicamente caracteres especiales](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-post.cy.js#L112)  | Escenario aleatorio | Mockaroo
 14 | [Actualizar un Tag existente con todos los campos opcionales y obligatorios](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-post.cy.js#L112)  | Escenario aleatorio | Faker
 
 
