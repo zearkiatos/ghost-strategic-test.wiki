@@ -64,7 +64,7 @@ A continuación la relación de monkeys creados para la semana 1
 |1|Páginas|Monkey para pruebas de reconocimiento en la funcionalidad de páginas [ver monkey](https://github.com/zearkiatos/ghost-strategic-test/blob/864224410214c506bd160acd9d54fad799cf17bc/cypress/e2e/monkey/smart-monkey.cy.js#L659)|
 |2|Post | Monkeys para creación de post [Ver monkey](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/monkey/monkey-test-for-post.cy.js)|
 |3|Tags| Monkeys para creación de Tags [Ver monkey](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/monkey/monkey-test-for-post.cy.js)|
-|4|SignIn| Monkeys para inicio de sesión [Ver monkey](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/monkey/monkey-test-for-post.cy.js)|
+|4|SignIn| Monkeys para inicio de sesión [Ver monkey](https://github.com/zearkiatos/ghost-strategic-test/blob/75aa69b4aa457cd6439b63519669f1cb059bfd81/cypress/e2e/monkey/smart-monkey.cy.js#L740)|
 
 
 Resultado de ejecución de monkeys [ver aquí](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/results/monkey-execution.html)
