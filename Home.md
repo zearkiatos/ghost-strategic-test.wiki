@@ -5,7 +5,7 @@
 
 ## Video de presentación de estrategia
 
-En el siguiente enlace podrá encontrar video de presentación de la estrategia de pruebas, **ver aquí**
+En el siguiente enlace podrá encontrar video de presentación de la estrategia de pruebas, [**ver aquí**](https://uniandes-my.sharepoint.com/:f:/g/personal/ma_tovarb12_uniandes_edu_co/ElKg_weQhmNHryr1XZZYAwIBY8V5IDFXf7Wa0klOfJctVw?e=YdxwFf)
 
 
 
