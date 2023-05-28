@@ -150,5 +150,7 @@ A continuación encontrará el listado de incidencias encontradas en Ghost tras 
 15|[9](https://github.com/zearkiatos/ghost-strategic-test/issues/9)|Ghost - Error en creación de un Tag - Límite máximo de caracteres en descripción|
 16|[10](https://github.com/zearkiatos/ghost-strategic-test/issues/10)|Ghost - Alerta de error obstructiva en actualización de Tag|
 17|[11](https://github.com/zearkiatos/ghost-strategic-test/issues/11)|Ghost - En el formulario de creación de post el botón de agregar imagenes, html o markdown desaparece al ubicar foco en el titulo|
+18|[12](https://github.com/zearkiatos/ghost-strategic-test/issues/12)|Ghost - Error creación de Tag en Descripción de la sección Meta|
+19|[13](https://github.com/zearkiatos/ghost-strategic-test/issues/13)|Ghost - Error actualización de Tag en Descripción de la sección Meta|
 
 [Ver carpeta de la estrategia](https://uniandes-my.sharepoint.com/:f:/g/personal/ma_tovarb12_uniandes_edu_co/EvhDZJAmVyxEmxa9coKhLqUBWdvXwRmcXQXhREdvG49Sow?e=dNairW)
