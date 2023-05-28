@@ -90,9 +90,9 @@ Escenario | Descripción de escenario  | Estrategia | Generación de datos
 12 | [Actualizar un Tag con todos los campos opcionales](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-post.cy.js#L112)  | Escenario aleatorio | Mockaroo
 13 | [Actualizar un tag habilitar opción Facebook Titulo - Unicamente caracteres especiales](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-post.cy.js#L112)  | Escenario aleatorio | Mockaroo
 14 | [Actualizar un Tag existente con todos los campos opcionales y obligatorios](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-post.cy.js#L112)  | Escenario aleatorio | Faker
-
-
-
+15 | [Ingreso fallido debido al password incorrecto](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-post.cy.js#L112)  | Escenario aleatorio | Faker
+16 | [Ingreso fallido debido al correo incorrecto](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-post.cy.js#L112)  | Escenario aleatorio | Faker
+17 | [iniciar session al sistema correctamente](https://github.com/zearkiatos/ghost-strategic-test/blob/develop/cypress/e2e/e2e-test/test-create-post.cy.js#L112)  | Escenario aleatorio | Faker
 
 ## Precondiciones
 1. Ghost previamente instalado
